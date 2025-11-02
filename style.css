@@ -1,0 +1,33 @@
+h1 {
+    color: azure;
+    background-color: rgb(40, 100, 40);
+    text-align: center;
+    margin-top: 50px;
+    font-size: 75px;
+}
+
+img {
+    margin-top: -40px;
+    margin-left: 30px;
+    width: 18%;
+}
+
+span {
+    text-align: right;
+}
+
+
+.box {
+    text-align: right;
+}
+
+p {
+    background-color: darkgreen;
+    color: white;
+    font-size: 23px;
+    margin-left: 500px;
+    margin-right: 25px;
+    margin-top: -450px;
+    text-align: center;
+}
+
